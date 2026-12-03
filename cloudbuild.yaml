@@ -1,6 +1,6 @@
 steps:
   - id: setup
-    name: 'gcr.io/cloud-builders/gcloud'
+    name: 'gcr.io/cloud-builders/gcloud@sha256:8a992f0e2c49a364e866718881c9f4d687e733a15c10103d634a167909ca00ca'
     entrypoint: 'bash'
     args:
       - '-e'
